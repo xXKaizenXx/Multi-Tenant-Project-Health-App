@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --tenant: 220 70% 50%;
+  --background: 240 10% 98%;
+  --foreground: 240 10% 4%;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: 240 10% 6%;
+    --foreground: 240 10% 96%;
+  }
+}
+
+body {
+  color: hsl(var(--foreground));
+  background: hsl(var(--background));
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
